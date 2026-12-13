@@ -3,6 +3,7 @@
 [![Website](https://img.shields.io/badge/Website-ipcrazy.com-2563eb?style=flat-square)](https://ipcrazy.com)
 [![Docs](https://img.shields.io/badge/Docs-docs.ipcrazy.com-0f172a?style=flat-square)](https://docs.ipcrazy.com)
 [![IP Tools](https://img.shields.io/badge/Free_IP_Tools-12_Diagnostics-059669?style=flat-square)](https://ipcrazy.com/tools)
+[![Proxy Doctor CLI](https://img.shields.io/badge/CLI-proxy--doctor-7c3aed?style=flat-square)](https://github.com/ipcrazy-com/proxy-doctor)
 [![Examples](https://img.shields.io/badge/Code_Examples-ipcrazy--proxy--examples-d97706?style=flat-square)](https://github.com/ipcrazy-com/ipcrazy-proxy-examples)
 
 **[IPCrazy](https://ipcrazy.com)** (`ipcrazy.com`) provides predictable, developer-first global proxy infrastructure over two unified white-label gateways with native **HTTP(S)** and **SOCKS5** support, real-time city stock visibility, and prepaid **USD pay-as-you-go** billing.
@@ -31,7 +32,7 @@ curl --proxy "http://static.ipcrazy.com:6616" \
   "https://ipcrazy.com/api/v1/ip"
 ```
 
-Looking for Python (`requests`, `httpx`, `Scrapy`), Node.js (`undici`), or Playwright templates? Check out **[ipcrazy-proxy-examples](https://github.com/ipcrazy-com/ipcrazy-proxy-examples)**.
+Looking for Python (`requests`, `httpx`, `Scrapy`), Node.js (`undici`), or Playwright templates? Check out **[ipcrazy-proxy-examples](https://github.com/ipcrazy-com/ipcrazy-proxy-examples)** — or benchmark any HTTP(S)/SOCKS5 proxy list from your terminal with **[proxy-doctor](https://github.com/ipcrazy-com/proxy-doctor)**.
 
 ## 12 Free Online IP Diagnostic Tools
 
